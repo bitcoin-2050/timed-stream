@@ -1,5 +1,7 @@
 # bitcoin2050-timed-stream
 
+[![tests](https://github.com/bitcoin-2050/timed-stream/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/timed-stream/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-timed-stream)](https://crates.io/crates/bitcoin2050-timed-stream) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-timed-stream)](https://docs.rs/bitcoin2050-timed-stream) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/bitcoin-2050/timed-stream/blob/main/LICENSE)
+
 ![bitcoin2050-timed-stream waits a second for an answer on a TCP connection, lets your program do something else, and loses no byte of what comes.](https://bitcoin2050.org/pictures/timed-stream/cover.svg)
 
 Wait a second for an answer on a TCP connection, do something else, then wait again, and lose nothing. With the read timeout of `TcpStream`, a program on Windows loses data now and then: what comes at the very moment when the second ends is taken from the connection, and the read answers with an error. This crate waits another way there.
